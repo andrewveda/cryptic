@@ -1,4 +1,19 @@
 [
+
+
+{
+  "id": 199,
+  "clue": "At heart, a winner. Sounds like car pay chasing Dream Kavitha - amazing quest! (5)",
+  "answer": "SEIZE",
+  "definition": "Sounds like car pay",
+  "fodder": "chasing Dream Kavitha - amazing quest!",
+  "indicator": "At heart, a winner.",
+  "type": "hidden, homophone, acrostic",
+  "difficulty": "easy",
+  "date": "2026-12-04",
+  "explanation": "",
+  "author": "Andrew Veda"
+},
 {
   "id": 198,
   "clue": "First, a new umbrella for an amazing journalist (3)",
