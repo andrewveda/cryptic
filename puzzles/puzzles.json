@@ -1,5 +1,17 @@
 [
-
+{
+  "id": 200,
+  "clue": "Karthikeyan rejects all limits to move upwards and grow (4)",
+  "answer": "HIKE",
+  "definition": "to move upwards and grow",
+  "fodder": "Karthikeyan",
+  "indicator": "rejects all limits",
+  "type": "hidden, double def",
+  "difficulty": "easy",
+  "date": "2026-12-06",
+  "explanation": "The straightforward meaning is that Karthikeyan rejects all limits and is completely focused on his growth.",
+  "author": "Andrew Veda"
+},
 
 {
   "id": 199,
