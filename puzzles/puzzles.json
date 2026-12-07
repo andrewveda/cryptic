@@ -1,5 +1,19 @@
 [
 {
+  "id": 201,
+  "clue": "In a flash, Meenz loses her Queen but shines! (5)",
+  "answer": "SHEEN",
+  "definition": "shines",
+  "fodder": "flash, Meenz",
+  "indicator": "In",
+  "type": "hidden",
+  "difficulty": "easy",
+  "date": "2026-12-07",
+  "explanation": "😋",
+  "author": "Andrew Veda"
+},
+
+{
   "id": 200,
   "clue": "Karthikeyan rejects all limits to move upwards and grow (4)",
   "answer": "HIKE",
