@@ -1,4 +1,31 @@
 [
+
+{
+  "id": 203,
+  "clue": "Notifications talk. Clever, fearless Princy strikes ostrich second time.(6)",
+  "answer": "ALERTS",
+  "definition": "Notifications",
+  "fodder": "talk. Clever, fearless Princy strikes ostrich",
+  "indicator": "second time",
+  "type": "acrostic, hidden",
+  "difficulty": "easy",
+  "date": "2026-12-08",
+  "explanation": "I kept getting notifications throughout the day from the assignment poll i.e. the notifications kept talking. Since I keep saying in class that only actions should speak, this constant pinging could be a reference to Princy striking my ostrich like Flights of Fancy - Coincidentally,I was listening to Dawkins where I keep telling myself that everything is fine and that all my kiddos will complete all the assignments. The straightforward cryptic clue indicator tells us which letter to take getting all the fodder words. ",
+  "author": "Andrew Veda"
+},
+{
+  "id": 202,
+  "clue": "Running, Princy leaves sea sounds, enters a street. (6)",
+  "answer": "SPRINT",
+  "definition": "Running",
+  "fodder": "Princy street",
+  "indicator": "leaves sea sounds, enters",
+  "type": "hidden, homophone",
+  "difficulty": "medium",
+  "date": "2026-12-08",
+  "explanation": "It could be a description of Princy's morning jog from Marina into the streets of Chennai. A cryptic indicator telling is which sounds to drop and where the remaining letters go!",
+  "author": "Andrew Veda"
+},
 {
   "id": 201,
   "clue": "In a flash, Meenz loses her Queen but shines! (5)",
