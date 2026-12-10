@@ -1,5 +1,18 @@
 [
 {
+  "id": 205,
+  "clue": "3+5=8! Megarshith dances in US loo, deserving great praise and honour. (8)",
+  "answer": "GLORIOUS",
+  "definition": "deserving great praise and honour",
+  "fodder": "Megarshith US loo",
+  "indicator": "3 5 8 dances in",
+  "type": "anagram, hidden",
+  "difficulty": "medium",
+  "date": "2026-12-08",
+  "explanation": "",
+  "author": "Andrew Veda"
+},
+{
   "id": 204,
   "clue": "3+5=8! Megarshith dances in US loo, deserving great praise and honour. (8)",
   "answer": "GLORIOUS",
