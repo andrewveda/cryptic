@@ -1,5 +1,18 @@
 [
 {
+  "id": 206,
+  "clue": "At first Vader takes the heart of Jedi and takes Yoda at last for sacred wisdom (4)",
+  "answer": "VEDA",
+  "definition": "sacred wisdom",
+  "fodder": "Vader Jedi Yoda",
+  "indicator": "At first heart at last",
+  "type": "charade",
+  "difficulty": "easy",
+  "date": "2026-12-14",
+  "explanation": "",
+  "author": "Andrew Veda"
+},
+{
   "id": 205,
   "clue": "Poetry dances. Hikaru leaves first rank",
   "answer": "HAIKU",
