@@ -1164,18 +1164,28 @@ function showHint(type) {
 function highlightClue(tgt, cls) {
   const el  = document.getElementById('clueBox');
   const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  if (new RegExp(esc(tgt.trim()), 'i').test(rawClue)) {
-    el.innerHTML = rawClue.replace(
-      new RegExp(esc(tgt.trim()), 'i'),
-      `<span class="${cls}">$&</span>`
-    );
+  const html = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+
+  // Exact contiguous phrase
+  const m = new RegExp(esc(tgt.trim()), 'i').exec(rawClue);
+  if (m) {
+    el.innerHTML = html(rawClue.slice(0, m.index))
+      + `<span class="${cls}">${html(m[0])}</span>`
+      + html(rawClue.slice(m.index + m[0].length));
     return;
   }
-  let h = rawClue;
-  tgt.trim().split(/\s+/).filter(w => w.replace(/\W/g,'').length > 1).forEach(w => {
-    h = h.replace(new RegExp(`\\b${esc(w)}\\b`, 'gi'), `<span class="${cls}">$&</span>`);
-  });
-  el.innerHTML = h;
+
+  // Fallback: highlight each word in ONE pass (never re-scans inserted tags)
+  const words = [...new Set(
+    tgt.trim().split(/\s+/)
+      .filter(w => w.replace(/\W/g,'').length > 1)
+      .map(w => esc(w.toLowerCase()))
+  )].sort((a, b) => b.length - a.length);
+
+  if (!words.length) { el.textContent = rawClue; return; }
+
+  const re = new RegExp(`\\b(?:${words.join('|')})\\b`, 'gi');
+  el.innerHTML = html(rawClue).replace(re, w => `<span class="${cls}">${w}</span>`);
 }
 
 /* ── CHECK ── */
