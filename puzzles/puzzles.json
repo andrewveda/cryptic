@@ -1,5 +1,18 @@
 [
 {
+  "id": 207,
+  "clue": "Where hides intelligent Pacman? Leaving Andrew searching him first in his class to unveil the brutal demands of greatness (8)",
+  "answer": "WHIPLASH",
+  "definition": "in his class to unveil the brutal demands of greatness",
+  "fodder": "Where hides intelligent Pacman? Leaving Andrew searching him in his class",
+  "indicator": "first",
+  "type": "acronym",
+  "difficulty": "easy",
+  "date": "2026-12-15",
+  "explanation": "Intelligent Pacman has gone missing, leaving Andrew searching for him in his class, much like Terence Fletcher in Whiplash, whose class unveils the brutal demands of greatness. Fletcher does not really miss Andrew Neiman in his classes (or maybe he does?), because he is exactly the kind of student he always wanted, one worth pushing past his potential. We have a straightforward indicator first!",
+  "author": "Andrew Veda"
+},
+  {
   "id": 206,
   "clue": "At first Vader takes the heart of Jedi and takes Yoda at last for sacred wisdom (4)",
   "answer": "VEDA",
