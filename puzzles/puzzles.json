@@ -1,5 +1,18 @@
 [
 {
+  "id": 208,
+  "clue": "I'd exist on my own. Spartans! What is your profession? (8)",
+  "answer": "IDENTITY",
+  "definition": "What is your profession?",
+  "fodder": "I'd exist on my own",
+  "indicator": "Spartans",
+  "type": "charade",
+  "difficulty": "medium",
+  "date": "2026-12-16",
+  "explanation": "When Leonidas asks his Spartans their profession in 300, they answer with one roar, declaring not just what they do but who they are. Recollect Angela Duckworth's lessons in her TED on Grit.",
+  "author": "Andrew Veda"
+},
+{
   "id": 207,
   "clue": "Where hides intelligent Pacman? Leaving Andrew searching him first in his class to unveil the brutal demands of greatness (8)",
   "answer": "WHIPLASH",
