@@ -1,5 +1,18 @@
 [
 {
+  "id": 209,
+  "clue": "In Sindarov, feline sounds not connected (7)",
+  "answer": "OFFLINE",
+  "definition": "not connected",
+  "fodder": "Sindarov, feline",
+  "indicator": "In sounds",
+  "type": "hidden, homophone",
+  "difficulty": "medium",
+  "date": "2026-12-17",
+  "explanation": "",
+  "author": "Andrew Veda"
+},
+{
   "id": 208,
   "clue": "I'd exist on my own. Spartans! What is your profession? (8)",
   "answer": "IDENTITY",
