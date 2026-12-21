@@ -1,6 +1,18 @@
 [
 
-
+{
+  "id": 211,
+  "clue": "Goldberg misses second gin, gin adds energy for eggplant (9)",
+  "answer": "AUBERGINE",
+  "definition": "Eggplant",
+  "fodder": "Goldberg energy gin energy",
+  "indicator": "misses second gin adds",
+  "type": "charade",
+  "difficulty": "medium",
+  "date": "2026-12-21",
+  "explanation": "",
+  "author": "Andrew Veda"
+},
 {
   "id": 210,
   "clue": "Without a hive, scrambling, Abhinav, gets birthday bumps from everyone for a small kingdom (6)",
