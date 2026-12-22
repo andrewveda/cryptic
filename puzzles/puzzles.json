@@ -1,5 +1,17 @@
 [
-
+{
+  "id": 212,
+  "clue": "Hopping marsupial, island gold, mostly strange and the first in central LA (9) ",
+  "answer": "AUSTRALIA",
+  "definition": "Hopping marsupial island",
+  "fodder": "gold strange first LA",
+  "indicator": "mostly central",
+  "type": "charade",
+  "difficulty": "medium",
+  "date": "2026-12-22",
+  "explanation": "",
+  "author": "Andrew Veda"
+},
 {
   "id": 211,
   "clue": "Goldberg misses second gin, gin adds energy for eggplant (9)",
