@@ -1,5 +1,17 @@
 [
-
+{
+  "id": 214,
+  "clue": "Captivated on Page 3, where Windows caches Kohulan's classy dancing action (7)",
+  "answer": "ENCHANT",
+  "definition": "Captivated",
+  "fodder": "where Windows caches Kohulan's classy dancing action",
+  "indicator": "on Page 3",
+  "type": "acrostic",
+  "difficulty": "easy",
+  "date": "2026-12-23",
+  "explanation": "Inspiration from Yes, Prime Minister",
+  "author": "Andrew Veda"
+},
 {
   "id": 213,
   "clue": "Full of energy and excitement, Meenakshi's 4th queen enters a bullet brawl (9)",
